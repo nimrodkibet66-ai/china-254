@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>iPhoneMall Kenya — Pro Max Collection</title>
+  <meta name="description" content="iPhoneMall Kenya — Pro Max iPhones with Kenya delivery and checkout information.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top"><span>iPhone</span>Mall <small>KENYA</small></a>
+  <div class="search"><span>⌕</span><input id="search" type="search" placeholder="Search iPhone 17 Pro Max, 16 Pro Max..." autocomplete="off"></div>
+  <nav>
+    <a href="#phones">iPhones</a><a href="#deals">Deals</a><a href="#how">How it works</a>
+    <button class="cartBtn" id="cartBtn">🛒 Cart <b id="cartCount">0</b></button>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="heroCopy">
+    <div class="eyebrow">IPHONE PRO MAX ONLY · KENYA</div>
+    <h1>iPhone 17 Pro Max.<br><span>Cosmic Orange.</span></h1>
+    <p>Browse the Pro Max collection, review the price and product details, then add your phone to cart.</p>
+    <div class="offer"><div><b>🔥 SPECIAL OFFER</b><strong>KSh 218,080</strong></div><div><del>KSh 229,999</del><small>Limited offer</small></div></div>
+    <div class="actions"><button class="primary" id="buyHero">Buy now</button><button class="secondary" id="cartHero">Add to cart</button></div>
+    <div class="trust"><span>✓ Product photos</span><span>✓ Kenya-wide delivery</span><span>✓ Checkout details</span></div>
+  </div>
+  <div class="heroVisual">
+    <img src="assets/iphone-17-pro-max.svg" alt="iPhone 17 Pro Max Cosmic Orange">
+    <div class="heroOffer"><b>LIMITED OFFER</b><span>Premium Pro Max · Kenya delivery</span><strong>Shop today</strong></div>
+  </div>
+</section>
+
+<section class="promo" id="deals">
+  <div><small>LIMITED-TIME DEAL</small><h2>Pro Max collection.<br>Kenya delivery.</h2><p>Choose your Pro Max model and review the details before checkout.</p></div>
+  <button class="primary" id="shopNow">Shop now</button>
+</section>
+
+<section id="phones" class="collection">
+  <div class="sectionHead">
+    <div><small>IPHONE PRO MAX COLLECTION</small><h2>Choose your iPhone Pro Max</h2><p>All four models are Pro Max.</p></div>
+    <div class="filters"><button class="active" data-filter="all">All</button><button data-filter="deal">Deals</button><button data-filter="new">New</button></div>
+  </div>
+  <div class="grid" id="products"></div>
+</section>
+
+<section id="how" class="how">
+  <h2>Simple checkout</h2>
+  <div class="steps">
+    <div><b>1</b><h3>Choose phone</h3><p>Open a Pro Max product, review the price and add it to your cart.</p></div>
+    <div><b>2</b><h3>Kenya location</h3><p>Select your county and enter your town, area or landmark.</p></div>
+    <div><b>3</b><h3>Payment information</h3><p>Follow the payment instructions shown by the shop. Never share your M-Pesa PIN.</p></div>
+  </div>
+</section>
+</main>
+
+<div class="modal" id="productModal"><div class="panel productPanel"><button class="close" data-close>×</button><div id="productDetail"></div></div></div>
+<div class="modal" id="cartModal"><div class="panel cartPanel"><button class="close" data-close>×</button><h2>Your cart</h2><div id="cartItems"></div><div class="cartTotal"><span>Total</span><b id="cartTotal">KSh 0</b></div><button class="primary full" id="checkoutCart">Continue</button></div></div>
+
+<button class="helpFab" id="helpFab">💬</button>
+<div class="helpBox" id="helpBox"><div class="helpHead">iPhoneMall Help <button id="closeHelp">×</button></div><div class="helpBody"><b>🤖 Assistant</b><p id="helpText">I can help with Pro Max prices, cart and checkout.</p></div><div class="helpInput"><input id="helpInput" placeholder="Type your question..."><button id="helpSend">➤</button></div></div>
+
+<footer>iPhoneMall Kenya · Pro Max collection · Review your order details before payment.</footer>
+<script src="script.js"></script>
+</body>
+</html>
